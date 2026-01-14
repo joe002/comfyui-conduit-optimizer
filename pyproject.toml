@@ -1,0 +1,18 @@
+[project]
+name = "comfyui-conduit-optimizer"
+version = "1.1.0"
+description = "Non-linear inference optimization for ComfyUI: 4-tier VRAM, speculative generation, precision routing"
+license = "Apache-2.0"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0.0",
+]
+
+[project.urls]
+Repository = "https://github.com/joe002/comfyui-conduit-optimizer"
+
+[tool.comfy]
+PublisherId = "josephibrahim"
+DisplayName = "CONDUIT Inference Optimizer"
+Icon = ""

@@ -1,0 +1,9 @@
+CONDUIT - ComfyUI Inference Optimizer
+Copyright 2025 Joseph Ibrahim
+
+This product includes original optimization research:
+- 4-tier VRAM temperature gradient system
+- Speculative multi-branch generation with pruning
+- Dynamic precision routing (FP32/FP16/FP8)
+- Checksum-verified deterministic caching
+- DAG-based workflow analysis and scheduling
